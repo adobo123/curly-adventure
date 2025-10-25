@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Multiple Bouncing Oranges with Leaves, Stems, and Large Sunglasses</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+  }
+
+  .scene {
+    display: flex;
+    gap: 40px;
+  }
+
+  .orange-container {
+    position: relative;
+    width: 150px;
+    height: 200px;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-50px); }
+  }
+
+  .orange {
+    width: 150px;
+    height: 150px;
+    background-color: orange;
+    border-radius: 50%;
+    position: relative;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  /* Stems */
+  .stem {
+    position: absolute;
+    bottom: 150px; /* Position at the top of the orange */
+    width: 4px;
+    height: 40px;
+    background-color: green;
+    border-radius: 2px;
+  }
+  .stem-left {
+    left: 40px;
+    transform: rotate(-20deg);
+  }
+  .stem-right {
+    right: 40px;
+    transform: rotate(20deg);
+  }
+
+  /* Leaves */
+  .leaf {
+    position: absolute;
+    width: 40px;
+    height: 20px;
+    background-color: green;
+    border-radius: 20px 20px 0 0;
+    transform: rotate(45deg);
+  }
+
+  /* Position leaves on the orange */
+  .leaf-left {
+    top: -10px;
+    left: -10px;
+    transform: rotate(-45deg);
+  }
+  .leaf-right {
+    top: -10px;
+    right: -10px;
+    transform: rotate(45deg);
+  }
+
+  /* Enlarged sunglasses with "Sign" text */
+  .sunglasses {
+    position: absolute;
+    top: 50px;
+    left: 25px;
+    display: flex;
+    gap: 20px;
+  }
+
+  .lens {
+    width: 70px; /* larger width */
+    height: 30px; /* larger height */
+    background-color: black;
+    border-radius: 15px; /* more rounded for bigger lenses */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px; /* bigger font size */
+    color: white;
+    font-weight: bold;
+  }
+
+  .bridge {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 4px;
+    background-color: black;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+
+<div class="scene">
+  <div class="orange-container">
+    <div class="orange">
+      <!-- Stems -->
+      <div class="stem stem-left"></div>
+      <div class="stem stem-right"></div>
+      <!-- Leaves -->
+      <div class="leaf leaf-left"></div>
+      <div class="leaf leaf-right"></div>
+      <!-- Sunglasses -->
+      <div class="sunglasses">
+        <div class="lens">Sign</div>
+        <div class="bridge"></div>
+        <div class="lens">Sign</div>
+      </div>
+    </div>
+  </div>
+  <div class="orange-container" style="animation-delay: 0.5s;">
+    <div class="orange">
+      <!-- Stems -->
+      <div class="stem stem-left"></div>
+      <div class="stem stem-right"></div>
+      <!-- Leaves -->
+      <div class="leaf leaf-left"></div>
+      <div class="leaf leaf-right"></div>
+      <!-- Sunglasses -->
+      <div class="sunglasses">
+        <div class="lens">Sign</div>
+        <div class="bridge"></div>
+        <div class="lens">Sign</div>
+      </div>
+    </div>
+  </div>
+  <div class="orange-container" style="animation-delay: 1s;">
+    <div class="orange">
+      <!-- Stems -->
+      <div class="stem stem-left"></div>
+      <div class="stem stem-right"></div>
+      <!-- Leaves -->
+      <div class="leaf leaf-left"></div>
+      <div class="leaf leaf-right"></div>
+      <!-- Sunglasses -->
+      <div class="sunglasses">
+        <div class="lens">Sign</div>
+        <div class="bridge"></div>
+        <div class="lens">Sign</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
